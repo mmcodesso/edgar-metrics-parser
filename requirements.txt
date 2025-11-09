@@ -1,0 +1,29 @@
+# Core Data Handling and Numerics
+numpy
+pandas
+aiohttp
+
+# HTML Parsing
+beautifulsoup4
+lxml  # Recommended parser for BeautifulSoup, often faster
+
+# NLP and Text Processing
+spacy           # Core NLP library (ensure version 3+)
+textacy         # NLP library (used for ngrams)
+textstat       # Readability scores
+textblob        # Simple text processing
+vaderSentiment  # Rule-based sentiment analysis
+
+# Fuzzy String Matching
+fuzzywuzzy
+python-Levenshtein # Optional, but significantly speeds up fuzzywuzzy
+
+# Progress Bar
+tqdm
+
+# Note: Standard libraries like logging, os, asyncio, configparser, re,
+# string, glob, datetime, typing, math, warnings are part of Python
+# and do not need to be listed here.
+# Database Connectivity
+psycopg2-binary
+sqlalchemy
