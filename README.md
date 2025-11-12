@@ -184,13 +184,15 @@ The script enforces the following SEC API limits:
 - Maximum 10 requests per second
 - User-Agent header with contact information is required
 
-## License  
-MIT License
+## License
 
-Copyright (c) 2025
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+You are free to share and adapt the material for personal and academic use, provided appropriate credit is given and the use is non-commercial. For commercial use permissions, please contact us.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+* Human-readable summary: <https://creativecommons.org/licenses/by-nc/4.0/>
+* Full legal code: <https://creativecommons.org/licenses/by-nc/4.0/legalcode>
+
+See the `LICENSE` file in this repository for details.
